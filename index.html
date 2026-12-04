@@ -313,7 +313,94 @@
 
         <div class="space-y-12">
 
-          <!-- PROJECT 1: NIDO -->
+          <!-- PROJECT 1: SIMULADOR FX (USD/COP) -->
+          <article class="glass-card rounded-3xl p-6 sm:p-10 border border-teal-500/20 relative overflow-hidden group">
+            <div class="flex flex-col lg:flex-row gap-8 items-start">
+              
+              <!-- Content Left -->
+              <div class="flex-1 space-y-4">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="px-3 py-1 rounded-full text-xs font-bold bg-teal-500/20 text-teal-300 border border-teal-500/30">
+                    fx-import-simulator.vercel.app
+                  </span>
+                  <span class="px-3 py-1 rounded-full text-xs font-medium bg-amber-500/10 text-amber-300 border border-amber-500/20" data-i18n="p0-badge">
+                    Finanzas Cuantitativas & Comercio Exterior
+                  </span>
+                  <span class="px-3 py-1 rounded-full text-xs font-medium bg-ocean-800 text-mist-200">
+                    🟢 En Producción
+                  </span>
+                </div>
+
+                <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white" data-i18n="p0-title">
+                  Simulador Estocástico de Riesgo Cambiario y Costeo de Importaciones (USD/COP)
+                </h3>
+
+                <p class="text-mist-200 text-sm sm:text-base leading-relaxed" data-i18n="p0-desc">
+                  Herramienta analítica para mesas de tesorería y comercio exterior en Colombia. Modela la cascada de nacionalización aduanera (CIF, arancel DIAN, IVA y gastos portuarios) conectada en vivo a la TRM oficial, y ejecuta simulaciones de Monte Carlo (GBM) para determinar el CFaR 95%, TRM de equilibrio y viabilidad de coberturas Forward NDF por paridad cubierta de tasas.
+                </p>
+
+                <!-- Value Props / Features -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 py-2">
+                  <div class="p-3 rounded-xl bg-ocean-900/60 border border-teal-500/10">
+                    <span class="text-xs text-mist-300 block" data-i18n="p0-m1-label">Motor Estocástico</span>
+                    <span class="font-display font-bold text-sm sm:text-base text-teal-300" data-i18n="p0-m1-val">2.000 Escenarios (GBM)</span>
+                  </div>
+                  <div class="p-3 rounded-xl bg-ocean-900/60 border border-teal-500/10">
+                    <span class="text-xs text-mist-300 block" data-i18n="p0-m2-label">Valoración Derivados</span>
+                    <span class="font-display font-bold text-sm sm:text-base text-amber-400" data-i18n="p0-m2-val">Forward NDF (Banrep vs SOFR)</span>
+                  </div>
+                  <div class="p-3 rounded-xl bg-ocean-900/60 border border-teal-500/10">
+                    <span class="text-xs text-mist-300 block" data-i18n="p0-m3-label">Conexión Oficial</span>
+                    <span class="font-display font-bold text-sm sm:text-base text-emerald-400" data-i18n="p0-m3-val">TRM Datos Abiertos en Vivo</span>
+                  </div>
+                </div>
+
+                <!-- Tech & Business Stack Tags -->
+                <div class="flex flex-wrap gap-2 pt-2">
+                  <span class="text-xs px-2.5 py-1 rounded-md bg-ocean-800 text-mist-300 border border-teal-500/10">Next.js / TypeScript</span>
+                  <span class="text-xs px-2.5 py-1 rounded-md bg-ocean-800 text-mist-300 border border-teal-500/10">Monte Carlo (GBM)</span>
+                  <span class="text-xs px-2.5 py-1 rounded-md bg-ocean-800 text-mist-300 border border-teal-500/10">Liquidación Aduanera DIAN</span>
+                  <span class="text-xs px-2.5 py-1 rounded-md bg-ocean-800 text-mist-300 border border-teal-500/10">Forward NDF</span>
+                  <span class="text-xs px-2.5 py-1 rounded-md bg-ocean-800 text-mist-300 border border-teal-500/10">CFaR 95%</span>
+                </div>
+
+                <!-- Action Link -->
+                <div class="pt-4">
+                  <a href="https://fx-import-simulator.vercel.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-xs font-bold bg-teal-500 text-ocean-950 hover:bg-teal-400 transition-colors shadow-md">
+                    <span data-i18n="p0-cta">Abrir Simulador en Vivo</span>
+                    <span>↗</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Preview Card / UI representation -->
+              <div class="w-full lg:w-96 rounded-2xl bg-ocean-950/80 border border-teal-500/30 p-5 space-y-4 shadow-xl">
+                <div class="flex items-center justify-between border-b border-teal-500/10 pb-3">
+                  <div class="flex items-center gap-2">
+                    <div class="w-3 h-3 rounded-full bg-teal-400 animate-pulse"></div>
+                    <span class="font-display font-bold text-sm text-white">USD/COP Risk Engine</span>
+                  </div>
+                  <span class="text-[10px] px-2 py-0.5 rounded-full bg-teal-500/20 text-teal-300 font-bold">Monte Carlo GBM</span>
+                </div>
+                <div class="space-y-2">
+                  <div class="text-xs text-mist-300 font-medium">Tesorería & Comercio Exterior · Colombia</div>
+                  <div class="text-base font-bold text-white">Liquidación Arancelaria & Cobertura FX</div>
+                  <div class="flex justify-between items-center text-xs text-mist-300 pt-1">
+                    <span>TRM Spot & Futura</span>
+                    <span class="text-amber-400 font-bold">Paridad IBR vs SOFR</span>
+                  </div>
+                </div>
+                <div class="p-3 rounded-xl bg-ocean-900 border border-teal-500/20 text-[11px] text-mist-200 space-y-1">
+                  <div class="flex justify-between"><span>Cascada Aduanera:</span> <span class="text-teal-400 font-bold">FOB → CIF → DIAN</span></div>
+                  <div class="flex justify-between"><span>CFaR 95% (Riesgo Flujo):</span> <span class="text-amber-400 font-bold">2.000 Rutas</span></div>
+                  <div class="flex justify-between"><span>Estrategia Cobertura:</span> <span class="text-emerald-400 font-bold">Forward NDF</span></div>
+                </div>
+              </div>
+
+            </div>
+          </article>
+
+          <!-- PROJECT 2: NIDO -->
           <article class="glass-card rounded-3xl p-6 sm:p-10 border border-teal-500/20 relative overflow-hidden group">
             <div class="flex flex-col lg:flex-row gap-8 items-start">
               
@@ -941,6 +1028,7 @@
         <div class="flex items-center gap-4">
           <a href="https://linkedin.com/in/juan-s-otero-c/" target="_blank" class="hover:text-teal-400 transition-colors">LinkedIn</a>
           <a href="https://github.com/IIJuanMakiaII" target="_blank" class="hover:text-teal-400 transition-colors">GitHub</a>
+          <a href="https://fx-import-simulator.vercel.app" target="_blank" class="hover:text-teal-400 transition-colors">Simulador FX</a>
           <a href="https://www.nidopensiones.com/" target="_blank" class="hover:text-teal-400 transition-colors">Nido</a>
         </div>
       </div>
@@ -985,6 +1073,16 @@
         "projects-tag": "Casos de Estudio",
         "projects-title": "Soluciones Reales, Datos y Producto",
         "projects-sub": "Proyectos donde convergen el análisis económico, la validación de mercado y la ejecución tecnológica.",
+        "p0-badge": "Finanzas Cuantitativas & Comercio Exterior",
+        "p0-title": "Simulador Estocástico de Riesgo Cambiario y Costeo de Importaciones (USD/COP)",
+        "p0-desc": "Herramienta analítica para mesas de tesorería y comercio exterior en Colombia. Modela la cascada de nacionalización aduanera (CIF, arancel DIAN, IVA y gastos portuarios) conectada en vivo a la TRM oficial, y ejecuta simulaciones de Monte Carlo (GBM) para determinar el CFaR 95%, TRM de equilibrio y viabilidad de coberturas Forward NDF por paridad cubierta de tasas.",
+        "p0-m1-label": "Motor Estocástico",
+        "p0-m1-val": "2.000 Escenarios (GBM)",
+        "p0-m2-label": "Valoración Derivados",
+        "p0-m2-val": "Forward NDF (Banrep vs SOFR)",
+        "p0-m3-label": "Conexión Oficial",
+        "p0-m3-val": "TRM Datos Abiertos en Vivo",
+        "p0-cta": "Abrir Simulador en Vivo",
         "p1-badge": "Marketplace Estudiantil",
         "p1-desc": "Marketplace enfocado en resolver la inseguridad, desinformación y altas comisiones que enfrentan estudiantes de la Universidad del Magdalena al buscar pensiones y habitaciones.",
         "p1-feat1": "Inspección presencial física de cada inmueble (\"Verificado por Nido ✓\").",
@@ -1051,6 +1149,16 @@
         "projects-tag": "Case Studies",
         "projects-title": "Real-World Solutions, Data & Product",
         "projects-sub": "Projects where economic analysis, market validation, and technical execution converge.",
+        "p0-badge": "Quantitative Finance & Trade",
+        "p0-title": "Stochastic FX Risk & Import Costing Simulator (USD/COP)",
+        "p0-desc": "Analytical tool for corporate treasury desks and foreign trade in Colombia. Models the complete customs nationalization waterfall (CIF, DIAN tariff, VAT, and port fees) linked live to official TRM, running Monte Carlo simulations (GBM) to compute CFaR 95%, breakeven TRM, and Forward NDF hedging viability via covered interest rate parity.",
+        "p0-m1-label": "Stochastic Engine",
+        "p0-m1-val": "2,000 Scenarios (GBM)",
+        "p0-m2-label": "Derivatives Pricing",
+        "p0-m2-val": "Forward NDF (Banrep vs SOFR)",
+        "p0-m3-label": "Official Connection",
+        "p0-m3-val": "Live Open Data TRM",
+        "p0-cta": "Launch Live Simulator",
         "p1-badge": "Student Housing Marketplace",
         "p1-desc": "Marketplace solving insecurity, misinformation, and steep agency fees for Universidad del Magdalena students seeking vetted rentals.",
         "p1-feat1": "In-person physical inspection seal (\"Verified by Nido ✓\").",
