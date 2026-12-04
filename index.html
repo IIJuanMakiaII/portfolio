@@ -72,6 +72,36 @@
       -webkit-backdrop-filter: blur(16px);
       border: 1px solid rgba(56, 194, 216, 0.15);
     }
+    .project-description {
+      display: -webkit-box;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      overflow: hidden;
+    }
+    .skill-filter {
+      transition: color 180ms ease, background-color 180ms ease, border-color 180ms ease;
+    }
+    .skill-filter[aria-pressed="true"] {
+      background-color: #38C2D8;
+      border-color: #67E8F9;
+      color: #040E12;
+    }
+    .skills-grid {
+      transition: opacity 180ms ease, transform 180ms ease;
+    }
+    .skills-grid.is-filtering {
+      opacity: 0.45;
+      transform: translateY(3px);
+    }
+    .skill-card[hidden] {
+      display: none;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .skill-filter,
+      .skills-grid {
+        transition: none;
+      }
+    }
     .light .glass-card {
       background: rgba(255, 255, 255, 0.85);
       border: 1px solid rgba(8, 126, 150, 0.15);
@@ -147,6 +177,13 @@
             </button>
           </div>
 
+          <a href="/cv-juan-otero.pdf" download class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-full text-xs font-semibold text-teal-300 border border-teal-500/30 hover:bg-teal-500/10 hover:text-teal-200 transition-colors">
+            <svg class="w-3.5 h-3.5" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v4h14v-4" />
+            </svg>
+            <span class="sr-only sm:not-sr-only" data-i18n="nav-download-cv">Descargar CV</span>
+          </a>
+
           <!-- Contact Mini Button -->
           <a href="#contacto" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full text-xs font-bold bg-teal-400/10 text-teal-300 border border-teal-400/30 hover:bg-teal-400 hover:text-ocean-950 transition-all duration-200" data-i18n="header-cta">
             Hablemos
@@ -180,7 +217,7 @@
         <!-- Main Value Proposition Heading -->
         <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-[1.1] mb-6">
           <span class="block" data-i18n="hero-title-1">Criterio de Negocio y Economía.</span>
-          <span class="bg-gradient-to-r from-teal-300 via-teal-400 to-amber-400 bg-clip-text text-transparent" data-i18n="hero-title-2">
+          <span class="text-emerald-300" data-i18n="hero-title-2">
             Ejecución Técnica y Datos.
           </span>
         </h1>
@@ -277,22 +314,22 @@
           <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
             
             <div class="p-4 rounded-xl bg-ocean-900/50 border border-teal-500/10">
-              <div class="font-display font-extrabold text-3xl sm:text-4xl text-teal-300 mb-1">8,836+</div>
+              <div class="font-display font-extrabold text-3xl sm:text-4xl text-teal-300 tabular-nums mb-1">8,836+</div>
               <div class="text-xs text-mist-300 font-medium" data-i18n="metric-orders">Pedidos Automatizados (OCR)</div>
             </div>
 
             <div class="p-4 rounded-xl bg-ocean-900/50 border border-teal-500/10">
-              <div class="font-display font-extrabold text-3xl sm:text-4xl text-amber-400 mb-1">$140.4M</div>
+              <div class="font-display font-extrabold text-3xl sm:text-4xl text-amber-400 tabular-nums mb-1">$140.4M</div>
               <div class="text-xs text-mist-300 font-medium" data-i18n="metric-revenue">COP Facturación Gestionada</div>
             </div>
 
             <div class="p-4 rounded-xl bg-ocean-900/50 border border-teal-500/10">
-              <div class="font-display font-extrabold text-3xl sm:text-4xl text-teal-300 mb-1">84%</div>
+              <div class="font-display font-extrabold text-3xl sm:text-4xl text-teal-300 tabular-nums mb-1">84%</div>
               <div class="text-xs text-mist-300 font-medium" data-i18n="metric-digital">Adopción de Pagos Digitales</div>
             </div>
 
             <div class="p-4 rounded-xl bg-ocean-900/50 border border-teal-500/10">
-              <div class="font-display font-extrabold text-3xl sm:text-4xl text-coral-400 mb-1">+100</div>
+              <div class="font-display font-extrabold text-3xl sm:text-4xl text-coral-400 tabular-nums mb-1">+100</div>
               <div class="text-xs text-mist-300 font-medium" data-i18n="metric-certs">Cursos & Certificaciones</div>
             </div>
 
@@ -335,8 +372,8 @@
                   Simulador Estocástico de Riesgo Cambiario y Costeo de Importaciones (USD/COP)
                 </h3>
 
-                <p class="text-mist-200 text-sm sm:text-base leading-relaxed" data-i18n="p0-desc">
-                  Herramienta analítica para mesas de tesorería y comercio exterior en Colombia. Modela la cascada de nacionalización aduanera (CIF, arancel DIAN, IVA y gastos portuarios) conectada en vivo a la TRM oficial, y ejecuta simulaciones de Monte Carlo (GBM) para determinar el CFaR 95%, TRM de equilibrio y viabilidad de coberturas Forward NDF por paridad cubierta de tasas.
+                <p class="project-description text-mist-200 text-sm sm:text-base leading-relaxed" data-i18n="p0-desc">
+                  Modela costos de importación y riesgo cambiario con TRM oficial, simulación Monte Carlo y coberturas Forward NDF.
                 </p>
 
                 <!-- Value Props / Features -->
@@ -390,6 +427,36 @@
                     <span class="text-amber-400 font-bold">Paridad IBR vs SOFR</span>
                   </div>
                 </div>
+                <figure class="space-y-2">
+                  <figcaption class="flex items-center justify-between gap-2">
+                    <span class="text-[10px] font-bold uppercase tracking-wider text-mist-300" data-i18n="fx-chart-title">Distribución de márgenes</span>
+                    <span class="inline-flex items-center gap-1.5 text-[10px] font-bold text-amber-300">
+                      <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+                      <span data-i18n="fx-chart-cfar">CFaR 95%</span>
+                    </span>
+                  </figcaption>
+                  <svg class="block w-full h-auto" viewBox="0 0 320 144" role="img" aria-labelledby="fx-distribution-title fx-distribution-desc">
+                    <title id="fx-distribution-title" data-i18n="fx-chart-title">Distribución de márgenes</title>
+                    <desc id="fx-distribution-desc" data-i18n="fx-chart-description">Curva de escenarios de margen; la cola ámbar y roja representa el CFaR 95%.</desc>
+                    <defs>
+                      <linearGradient id="fx-margin-area" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#34D399" stop-opacity="0.36" />
+                        <stop offset="100%" stop-color="#34D399" stop-opacity="0.02" />
+                      </linearGradient>
+                      <linearGradient id="fx-risk-tail" x1="0" y1="0" x2="1" y2="0">
+                        <stop offset="0%" stop-color="#F5B938" stop-opacity="0.76" />
+                        <stop offset="100%" stop-color="#FF5C7A" stop-opacity="0.7" />
+                      </linearGradient>
+                    </defs>
+                    <path d="M18 127 C40 125 50 104 66 77 C84 46 103 29 126 30 C150 31 168 54 183 82 C197 108 208 119 226 123 C249 128 276 129 302 130 L302 134 L18 134 Z" fill="url(#fx-margin-area)" />
+                    <path d="M219 121 C235 125 249 128 270 129 C283 130 293 130 302 130 L302 134 L219 134 Z" fill="url(#fx-risk-tail)" />
+                    <path d="M18 127 C40 125 50 104 66 77 C84 46 103 29 126 30 C150 31 168 54 183 82 C197 108 208 119 226 123 C249 128 276 129 302 130" fill="none" stroke="#34D399" stroke-width="2" stroke-linecap="round" />
+                    <line x1="18" y1="134" x2="302" y2="134" stroke="#38C2D8" stroke-opacity="0.3" />
+                    <line x1="219" y1="20" x2="219" y2="134" stroke="#F5B938" stroke-width="1.5" stroke-dasharray="3 4" />
+                    <circle cx="219" cy="123" r="3" fill="#F5B938" />
+                    <text x="219" y="13" text-anchor="middle" fill="#D2DDD8" font-size="8" font-family="Instrument Sans, sans-serif" data-i18n="fx-chart-trm">TRM Spot / Forward</text>
+                  </svg>
+                </figure>
                 <div class="p-3 rounded-xl bg-ocean-900 border border-teal-500/20 text-[11px] text-mist-200 space-y-1">
                   <div class="flex justify-between"><span>Cascada Aduanera:</span> <span class="text-teal-400 font-bold">FOB → CIF → DIAN</span></div>
                   <div class="flex justify-between"><span>CFaR 95% (Riesgo Flujo):</span> <span class="text-amber-400 font-bold">2.000 Rutas</span></div>
@@ -422,8 +489,8 @@
                   Nido · Plataforma de Alojamiento Estudiantil en Santa Marta
                 </h3>
 
-                <p class="text-mist-200 text-sm sm:text-base leading-relaxed" data-i18n="p1-desc">
-                  Marketplace enfocado en resolver la inseguridad, desinformación y altas comisiones que enfrentan estudiantes de la <strong>Universidad del Magdalena</strong> al buscar pensiones y habitaciones.
+                <p class="project-description text-mist-200 text-sm sm:text-base leading-relaxed" data-i18n="p1-desc">
+                  Conecta estudiantes con arriendos verificados y reservas guiadas para una búsqueda más segura en Santa Marta.
                 </p>
 
                 <!-- Value Props / Features -->
@@ -502,8 +569,8 @@
                   El Sazón Casero · Pipeline OCR y Gestión Financiera
                 </h3>
 
-                <p class="text-mist-200 text-sm sm:text-base leading-relaxed" data-i18n="p2-desc">
-                  Diseño e implementación de un pipeline automatizado de conciliación bancaria y pedidos masivos. Extracción de comprobantes digitales mediante <strong>Google Cloud Vision OCR</strong> y análisis estructurado en <strong>Python / Pandas</strong>.
+                <p class="project-description text-mist-200 text-sm sm:text-base leading-relaxed" data-i18n="p2-desc">
+                  Automatiza pagos y pedidos con OCR, convirtiendo comprobantes en reportes financieros auditables.
                 </p>
 
                 <!-- Key Metrics Grid -->
@@ -580,8 +647,8 @@
                   Jabón Zero · Higiene Sostenible y Unit Economics
                 </h3>
 
-                <p class="text-mist-200 text-sm sm:text-base leading-relaxed" data-i18n="p3-desc">
-                  Concepto y estructuración de producto ecológico: láminas de jabón biodegradables de un solo uso en empaque compostable, eliminando residuos plásticos y optimizando la logística de peso para hostales y turismo en el Caribe colombiano.
+                <p class="project-description text-mist-200 text-sm sm:text-base leading-relaxed" data-i18n="p3-desc">
+                  Reemplaza botellas plásticas con jabón biodegradable y reduce en 85% el volumen de envío.
                 </p>
 
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 py-2">
@@ -749,10 +816,18 @@
           </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="flex flex-wrap gap-2 mb-6" role="group" aria-labelledby="skills-filter-label">
+          <span id="skills-filter-label" class="sr-only" data-i18n="skills-filter-label">Filtrar por categoría</span>
+          <button type="button" class="skill-filter px-4 py-2 rounded-full text-xs font-bold border border-teal-500/30 bg-ocean-800/70 text-mist-300 hover:border-teal-400/50 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-300 focus-visible:outline-offset-2" data-skill-filter="all" aria-pressed="true" aria-controls="skills-grid" onclick="setSkillFilter('all')" data-i18n="filter-all">Todas</button>
+          <button type="button" class="skill-filter px-4 py-2 rounded-full text-xs font-bold border border-teal-500/30 bg-ocean-800/70 text-mist-300 hover:border-teal-400/50 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-300 focus-visible:outline-offset-2" data-skill-filter="ai-data" aria-pressed="false" aria-controls="skills-grid" onclick="setSkillFilter('ai-data')" data-i18n="filter-ai-data">IA y Datos</button>
+          <button type="button" class="skill-filter px-4 py-2 rounded-full text-xs font-bold border border-teal-500/30 bg-ocean-800/70 text-mist-300 hover:border-teal-400/50 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-300 focus-visible:outline-offset-2" data-skill-filter="finance-trade" aria-pressed="false" aria-controls="skills-grid" onclick="setSkillFilter('finance-trade')" data-i18n="filter-finance-trade">Finanzas y Comercio</button>
+          <button type="button" class="skill-filter px-4 py-2 rounded-full text-xs font-bold border border-teal-500/30 bg-ocean-800/70 text-mist-300 hover:border-teal-400/50 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-teal-300 focus-visible:outline-offset-2" data-skill-filter="leadership-programs" aria-pressed="false" aria-controls="skills-grid" onclick="setSkillFilter('leadership-programs')" data-i18n="filter-leadership-programs">Liderazgo y Programas</button>
+        </div>
+
+        <div id="skills-grid" class="skills-grid grid grid-cols-1 md:grid-cols-2 gap-6">
 
           <!-- Category 1: IA & Transformación Digital -->
-          <div class="glass-card rounded-2xl p-6 sm:p-7 border border-teal-500/20 space-y-4 hover:border-teal-400/40 transition-colors">
+          <div class="skill-card glass-card rounded-2xl p-6 sm:p-7 border border-teal-500/20 space-y-4 hover:border-teal-400/40 transition-colors" data-skill-category="ai-data">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-3">
                 <div class="w-10 h-10 rounded-xl bg-teal-400/10 border border-teal-400/30 flex items-center justify-center text-teal-400 text-lg font-bold">
@@ -806,7 +881,7 @@
           </div>
 
           <!-- Category 2: Estrategia, Negocios & Finanzas -->
-          <div class="glass-card rounded-2xl p-6 sm:p-7 border border-teal-500/20 space-y-4 hover:border-amber-400/40 transition-colors">
+          <div class="skill-card glass-card rounded-2xl p-6 sm:p-7 border border-teal-500/20 space-y-4 hover:border-amber-400/40 transition-colors" data-skill-category="finance-trade">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-3">
                 <div class="w-10 h-10 rounded-xl bg-amber-400/10 border border-amber-400/30 flex items-center justify-center text-amber-400 text-lg font-bold">
@@ -860,7 +935,7 @@
           </div>
 
           <!-- Category 3: Liderazgo & Gestión Multicultural -->
-          <div class="glass-card rounded-2xl p-6 sm:p-7 border border-teal-500/20 space-y-4 hover:border-coral-400/40 transition-colors">
+          <div class="skill-card glass-card rounded-2xl p-6 sm:p-7 border border-teal-500/20 space-y-4 hover:border-coral-400/40 transition-colors" data-skill-category="leadership-programs">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-3">
                 <div class="w-10 h-10 rounded-xl bg-coral-500/10 border border-coral-500/30 flex items-center justify-center text-coral-400 text-lg font-bold">
@@ -907,7 +982,7 @@
           </div>
 
           <!-- Category 4: Academias Agrupadas (+83 Cursos) -->
-          <div class="glass-card rounded-2xl p-6 sm:p-7 border border-teal-500/20 space-y-4 hover:border-emerald-400/40 transition-colors">
+          <div class="skill-card glass-card rounded-2xl p-6 sm:p-7 border border-teal-500/20 space-y-4 hover:border-emerald-400/40 transition-colors" data-skill-category="leadership-programs">
             <div class="flex items-center justify-between">
               <div class="flex items-center gap-3">
                 <div class="w-10 h-10 rounded-xl bg-emerald-400/10 border border-emerald-400/30 flex items-center justify-center text-emerald-400 text-lg font-bold">
@@ -1049,6 +1124,16 @@
         "nav-profile": "Perfil Híbrido",
         "nav-credentials": "Credenciales",
         "nav-contact": "Contacto",
+        "nav-download-cv": "Descargar CV",
+        "skills-filter-label": "Filtrar por categoría",
+        "filter-all": "Todas",
+        "filter-ai-data": "IA y Datos",
+        "filter-finance-trade": "Finanzas y Comercio",
+        "filter-leadership-programs": "Liderazgo y Programas",
+        "fx-chart-title": "Distribución de márgenes",
+        "fx-chart-description": "Curva de escenarios de margen; la cola ámbar y roja representa el CFaR 95%.",
+        "fx-chart-cfar": "CFaR 95%",
+        "fx-chart-trm": "TRM Spot / Forward",
         "header-cta": "Hablemos",
         "hero-status": "Disponible para Analítica, Producto & Finanzas",
         "hero-title-1": "Criterio de Negocio y Economía.",
@@ -1075,7 +1160,7 @@
         "projects-sub": "Proyectos donde convergen el análisis económico, la validación de mercado y la ejecución tecnológica.",
         "p0-badge": "Finanzas Cuantitativas & Comercio Exterior",
         "p0-title": "Simulador Estocástico de Riesgo Cambiario y Costeo de Importaciones (USD/COP)",
-        "p0-desc": "Herramienta analítica para mesas de tesorería y comercio exterior en Colombia. Modela la cascada de nacionalización aduanera (CIF, arancel DIAN, IVA y gastos portuarios) conectada en vivo a la TRM oficial, y ejecuta simulaciones de Monte Carlo (GBM) para determinar el CFaR 95%, TRM de equilibrio y viabilidad de coberturas Forward NDF por paridad cubierta de tasas.",
+        "p0-desc": "Modela costos de importación y riesgo cambiario con TRM oficial, simulación Monte Carlo y coberturas Forward NDF.",
         "p0-m1-label": "Motor Estocástico",
         "p0-m1-val": "2.000 Escenarios (GBM)",
         "p0-m2-label": "Valoración Derivados",
@@ -1086,18 +1171,18 @@
         "p0-status": "🟢 En Producción",
         "footer-simulator": "Simulador FX",
         "p1-badge": "Marketplace Estudiantil",
-        "p1-desc": "Marketplace enfocado en resolver la inseguridad, desinformación y altas comisiones que enfrentan estudiantes de la Universidad del Magdalena al buscar pensiones y habitaciones.",
+        "p1-desc": "Conecta estudiantes con arriendos verificados y reservas guiadas para una búsqueda más segura en Santa Marta.",
         "p1-feat1": "Inspección presencial física de cada inmueble (\"Verificado por Nido ✓\").",
         "p1-feat2": "Busca, Escribe por WhatsApp, Verificación y Reserva protegida.",
         "p1-cta": "Visitar Sitio en Vivo",
         "p2-badge": "Operaciones Reales",
-        "p2-desc": "Diseño e implementación de un pipeline automatizado de conciliación bancaria y pedidos masivos. Extracción de comprobantes digitales mediante Google Cloud Vision OCR y análisis estructurado en Python / Pandas.",
+        "p2-desc": "Automatiza pagos y pedidos con OCR, convirtiendo comprobantes en reportes financieros auditables.",
         "p2-m1-label": "Días Operativos",
         "p2-m2-label": "Almuerzos Servidos",
         "p2-m3-label": "Margen Operativo",
         "p2-flow-title": "Pipeline de Datos",
         "p3-badge": "Diseño Circular",
-        "p3-desc": "Concepto y estructuración de producto ecológico: láminas de jabón biodegradables de un solo uso en empaque compostable, eliminando residuos plásticos y optimizando la logística de peso para hostales y turismo en el Caribe colombiano.",
+        "p3-desc": "Reemplaza botellas plásticas con jabón biodegradable y reduce en 85% el volumen de envío.",
         "p3-feat1": "0% plástico, fórmula biodegradable, empaque en papel de caña o kraft.",
         "p3-feat2": "Reducción del 85% en volumen y peso frente a botellas líquidas convencionales.",
         "p3-val-title": "Validación Económica",
@@ -1133,6 +1218,16 @@
         "nav-profile": "Hybrid Profile",
         "nav-credentials": "Credentials",
         "nav-contact": "Contact",
+        "nav-download-cv": "Download CV",
+        "skills-filter-label": "Filter by category",
+        "filter-all": "All",
+        "filter-ai-data": "AI & Data",
+        "filter-finance-trade": "Finance & Trade",
+        "filter-leadership-programs": "Leadership & Programs",
+        "fx-chart-title": "Margin distribution",
+        "fx-chart-description": "Projected margin scenarios; the amber and red tail represents CFaR 95%.",
+        "fx-chart-cfar": "CFaR 95%",
+        "fx-chart-trm": "TRM Spot / Forward",
         "header-cta": "Let's Talk",
         "hero-status": "Open to Business Analytics, Product & Finance Roles",
         "hero-title-1": "Business & Economic Judgment.",
@@ -1159,7 +1254,7 @@
         "projects-sub": "Projects where economic analysis, market validation, and technical execution converge.",
         "p0-badge": "Quantitative Finance & Trade",
         "p0-title": "Stochastic FX Risk & Import Costing Simulator (USD/COP)",
-        "p0-desc": "Analytical tool for corporate treasury desks and foreign trade in Colombia. Models the complete customs nationalization waterfall (CIF, DIAN tariff, VAT, and port fees) linked live to official TRM, running Monte Carlo simulations (GBM) to compute CFaR 95%, breakeven TRM, and Forward NDF hedging viability via covered interest rate parity.",
+        "p0-desc": "Models landed costs and FX risk using official TRM data, Monte Carlo scenarios, and Forward NDF hedges.",
         "p0-m1-label": "Stochastic Engine",
         "p0-m1-val": "2,000 Scenarios (GBM)",
         "p0-m2-label": "Derivatives Pricing",
@@ -1170,18 +1265,18 @@
         "p0-status": "🟢 Live",
         "footer-simulator": "FX Simulator",
         "p1-badge": "Student Housing Marketplace",
-        "p1-desc": "Marketplace solving insecurity, misinformation, and steep agency fees for Universidad del Magdalena students seeking vetted rentals.",
+        "p1-desc": "Connects students to verified rentals and guided bookings for a safer housing search in Santa Marta.",
         "p1-feat1": "In-person physical inspection seal (\"Verified by Nido ✓\").",
         "p1-feat2": "4-step flow: Search, WhatsApp Chat, Verification, and Secure Booking.",
         "p1-cta": "Visit Live Website",
         "p2-badge": "Real Operations",
-        "p2-desc": "Design and deployment of an automated bank reconciliation and high-volume order pipeline using Google Cloud Vision OCR and Python / Pandas data cleaning.",
+        "p2-desc": "Automates payments and bulk orders with OCR, turning receipts into auditable financial reports.",
         "p2-m1-label": "Operational Days",
         "p2-m2-label": "Lunches Served",
         "p2-m3-label": "Operating Margin",
         "p2-flow-title": "Data Pipeline",
         "p3-badge": "Circular Design",
-        "p3-desc": "Eco-friendly product structuring: single-use biodegradable soap sheets in compostable packaging, eliminating plastic waste and cutting 85% of shipping weight for Caribbean hostels.",
+        "p3-desc": "Replaces plastic bottles with biodegradable soap and cuts shipping volume by 85%.",
         "p3-feat1": "0% plastic, biodegradable formula, sugar cane or kraft paper packaging.",
         "p3-feat2": "85% reduction in volume and weight compared to liquid soap bottles.",
         "p3-val-title": "Economic Validation",
@@ -1215,6 +1310,21 @@
     };
 
     let currentLang = 'es';
+
+    function setSkillFilter(filter) {
+      const grid = document.getElementById('skills-grid');
+      grid.classList.add('is-filtering');
+
+      requestAnimationFrame(() => {
+        grid.querySelectorAll('[data-skill-category]').forEach(card => {
+          card.hidden = filter !== 'all' && card.dataset.skillCategory !== filter;
+        });
+        document.querySelectorAll('[data-skill-filter]').forEach(button => {
+          button.setAttribute('aria-pressed', String(button.dataset.skillFilter === filter));
+        });
+        grid.classList.remove('is-filtering');
+      });
+    }
 
     function setLanguage(lang) {
       currentLang = lang;
