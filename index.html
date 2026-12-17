@@ -170,6 +170,10 @@
     .dist svg { display: block; width: 100%; height: auto; overflow: visible; }
     .dist text { font: 500 12.5px var(--sans); fill: var(--ink); }
 
+    .iso svg { background: #FFFFFF; border: 1px solid var(--line); border-radius: 4px; fill: none; overflow: hidden; }
+    .iso svg * { vector-effect: non-scaling-stroke; }
+    .iso text { fill: #0F172A; }
+
     .feat { display: grid; gap: 18px; }
     .feat li { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; }
     .feat .ico { font-size: 1.125rem; color: var(--petrol); margin-top: 2px; grid-row: span 2; }
@@ -518,6 +522,60 @@
           </div>
         </article>
 
+        <!-- ISO 668 cubing and working capital optimizer -->
+        <article class="sheet">
+          <div class="cell c7 col">
+            <div>
+              <div class="facts">
+                <span class="site">cargo-working-capital-optimizer.vercel.app</span>
+                <span data-i18n="p4-badge">Logística internacional · Comercio exterior · Finanzas</span>
+                <span class="live"><svg class="ico ico-fill" aria-hidden="true"><use href="#i-dot"/></svg><span data-i18n="p0-status">En Producción</span></span>
+              </div>
+              <h3 class="name" data-i18n="p4-title">Optimizador de Cubicaje ISO 668 y Capital de Trabajo</h3>
+              <p class="desc" data-i18n="p4-desc">Planificador logístico y financiero para exportaciones e importaciones en Colombia. Modela contenedores ISO 668 (20GP, 40GP y 40HC) con control de peso vial Invías (24,5 t por unidad), visor técnico interactivo 3D/2D en HTML5 Canvas, cálculo de capital de trabajo inmovilizado en tránsito y punto de equilibrio LCL vs. FCL.</p>
+            </div>
+            <dl class="rows push">
+              <div><dt data-i18n="p4-m1-label">Contenedores ISO 668</dt><dd>20GP · 40GP · 40HC</dd></div>
+              <div><dt data-i18n="p4-m2-label">Control Vial Invías</dt><dd data-i18n="p4-m2-val">24,5 t por unidad</dd></div>
+              <div><dt data-i18n="p4-m3-label">Decisión de Embarque</dt><dd data-i18n="p4-m3-val">Equilibrio LCL vs. FCL</dd></div>
+            </dl>
+            <ul class="tools-used">
+              <li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>HTML5 Canvas</li>
+            </ul>
+            <div class="actions">
+              <a href="https://cargo-working-capital-optimizer.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-main"><span data-i18n="p4-cta">Abrir Optimizador en Vivo</span><svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></a>
+              <a href="https://github.com/IIJuanMakiaII/cargo-working-capital-optimizer" target="_blank" rel="noopener noreferrer" class="btn btn-quiet"><svg class="ico ico-fill" aria-hidden="true"><use href="#i-github"/></svg><span data-i18n="p4-code">Código Fuente</span></a>
+            </div>
+          </div>
+
+          <div class="cell tint c5 col engine">
+            <div>
+              <p class="over"><b>ISO 668 Load Planner</b><span>3D / 2D Canvas</span></p>
+              <p class="over"><span data-i18n="p4-scope">Exportación e Importación, Colombia</span></p>
+              <h4 data-i18n="p4-head">Cubicaje y Capital en Tránsito</h4>
+            </div>
+            <figure class="dist iso">
+              <figcaption data-i18n="p4-chart-title">Contenedor 40HC, medidas interiores</figcaption>
+              <svg viewBox="0 0 440 206" role="img" aria-labelledby="iso-t">
+                <title id="iso-t" data-i18n="p4-chart-desc">Diagrama isométrico de un contenedor 40HC con sus medidas interiores.</title>
+                <g stroke="#0F172A"><path d="M105.6 4.8 L381.7 89.2 L342.4 116.7 L66.3 32.3Z" fill="#F4F6F8"/><path d="M66.3 96.8 L342.4 181.2 L342.4 116.7 L66.3 32.3Z" fill="#FFFFFF"/><path d="M381.7 153.7 L342.4 181.2 L342.4 116.7 L381.7 89.2Z" fill="#F4F6F8"/></g>
+                <path d="M77.8 96.5L77.8 39.6M89.3 100.0L89.3 43.1M100.8 103.5L100.8 46.7M112.3 107.1L112.3 50.2M123.8 110.6L123.8 53.7M135.3 114.1L135.3 57.2M146.8 117.6L146.8 60.7M158.3 121.1L158.3 64.2M169.9 124.6L169.9 67.8M181.4 128.2L181.4 71.3M192.9 131.7L192.9 74.8M204.4 135.2L204.4 78.3M215.9 138.7L215.9 81.8M227.4 142.2L227.4 85.3M238.9 145.7L238.9 88.9M250.4 149.3L250.4 92.4M261.9 152.8L261.9 95.9M273.4 156.3L273.4 99.4M284.9 159.8L284.9 102.9M296.4 163.3L296.4 106.4M307.9 166.8L307.9 110.0M319.4 170.4L319.4 113.5M330.9 173.9L330.9 117.0M128.6 11.8L89.3 39.3M151.6 18.8L112.3 46.3M174.6 25.9L135.3 53.4M197.6 32.9L158.3 60.4M220.6 39.9L181.4 67.4M243.6 47.0L204.4 74.5M266.6 54.0L227.4 81.5M289.7 61.0L250.4 88.5M312.7 68.1L273.4 95.6M335.7 75.1L296.4 102.6M358.7 82.1L319.4 109.6" stroke="#0369A1" stroke-opacity=".45"/>
+                <path d="M362.1 167.5L362.1 102.9M374.6 155.8L374.6 97.0M368.3 160.2L368.3 101.4M355.8 169.0L355.8 110.2M349.5 173.4L349.5 114.6" stroke="#0369A1"/>
+                <g fill="#FFFFFF" stroke="#0F172A"><rect x="103.6" y="2.8" width="4" height="4"/><rect x="64.3" y="94.8" width="4" height="4"/><rect x="64.3" y="30.3" width="4" height="4"/><rect x="379.7" y="151.7" width="4" height="4"/><rect x="379.7" y="87.2" width="4" height="4"/><rect x="340.4" y="179.2" width="4" height="4"/><rect x="340.4" y="114.7" width="4" height="4"/></g>
+                <path d="M61.3 112.8L337.4 197.2M66.3 96.8L59.8 117.6M342.4 181.2L335.9 202.0M352.4 194.2L391.7 166.7M342.4 181.2L355.4 198.1M381.7 153.7L394.7 170.6M53.3 96.8L53.3 32.3M66.3 96.8L49.4 96.8M66.3 32.3L49.4 32.3" stroke="#0369A1"/>
+                <text x="193.4" y="171.0" text-anchor="middle" data-i18n="p4-dim-l">L 12,03 m</text>
+                <text x="380.1" y="194.5" text-anchor="start" data-i18n="p4-dim-w">A 2,35 m</text>
+                <text transform="translate(46.3 64.5) rotate(-90)" text-anchor="middle" data-i18n="p4-dim-h">H 2,69 m</text>
+              </svg>
+            </figure>
+            <dl class="rows push" style="--line:#B2C1C5">
+              <div><dt data-i18n="p4-r1">Visor Técnico</dt><dd data-i18n="p4-v1">Isométrico, Planta y Alzado</dd></div>
+              <div><dt data-i18n="p4-r2">Peso Bruto Evaluado</dt><dd data-i18n="p4-v2">Carga + Tara</dd></div>
+              <div><dt data-i18n="p4-r3">Capital Inmovilizado</dt><dd data-i18n="p4-v3">Según Días en Tránsito</dd></div>
+            </dl>
+          </div>
+        </article>
+
         <!-- Nido -->
         <article class="sheet nido">
           <div class="cell c8 col">
@@ -786,6 +844,7 @@
         <a href="https://linkedin.com/in/juan-s-otero-c/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://github.com/IIJuanMakiaII" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://fx-import-simulator.vercel.app" target="_blank" rel="noopener noreferrer" data-i18n="footer-simulator">Simulador FX</a>
+        <a href="https://cargo-working-capital-optimizer.vercel.app" target="_blank" rel="noopener noreferrer" data-i18n="footer-cargo">Cubicaje ISO 668</a>
         <a href="https://www.nidopensiones.com/" target="_blank" rel="noopener noreferrer">Nido</a>
       </nav>
     </div>
@@ -846,6 +905,30 @@
         "p0-cta": "Abrir Simulador en Vivo",
         "p0-status": "En Producción",
         "footer-simulator": "Simulador FX",
+        "footer-cargo": "Cubicaje ISO 668",
+        "p4-badge": "Logística internacional · Comercio exterior · Finanzas",
+        "p4-title": "Optimizador de Cubicaje ISO 668 y Capital de Trabajo",
+        "p4-desc": "Planificador logístico y financiero para exportaciones e importaciones en Colombia. Modela contenedores ISO 668 (20GP, 40GP y 40HC) con control de peso vial Invías (24,5 t por unidad), visor técnico interactivo 3D/2D en HTML5 Canvas, cálculo de capital de trabajo inmovilizado en tránsito y punto de equilibrio LCL vs. FCL.",
+        "p4-m1-label": "Contenedores ISO 668",
+        "p4-m2-label": "Control Vial Invías",
+        "p4-m2-val": "24,5 t por unidad",
+        "p4-m3-label": "Decisión de Embarque",
+        "p4-m3-val": "Equilibrio LCL vs. FCL",
+        "p4-cta": "Abrir Optimizador en Vivo",
+        "p4-code": "Código Fuente",
+        "p4-scope": "Exportación e Importación, Colombia",
+        "p4-head": "Cubicaje y Capital en Tránsito",
+        "p4-chart-title": "Contenedor 40HC, medidas interiores",
+        "p4-chart-desc": "Diagrama isométrico de un contenedor 40HC con sus medidas interiores.",
+        "p4-dim-l": "L 12,03 m",
+        "p4-dim-w": "A 2,35 m",
+        "p4-dim-h": "H 2,69 m",
+        "p4-r1": "Visor Técnico",
+        "p4-v1": "Isométrico, Planta y Alzado",
+        "p4-r2": "Peso Bruto Evaluado",
+        "p4-v2": "Carga + Tara",
+        "p4-r3": "Capital Inmovilizado",
+        "p4-v3": "Según Días en Tránsito",
         "p1-badge": "Marketplace Estudiantil",
         "p1-desc": "Marketplace especializado en alojamiento universitario para la comunidad de la Universidad del Magdalena en Santa Marta. Elimina intermediarios informales y fraudes mediante un protocolo presencial con sello «Verificado por Nido ✓», catálogo filtrable por distancia a pie al campus y presupuesto ($400k-$1.4M COP), y reserva asistida vía WhatsApp con desglose transparente de costos.",
         "p1-feat1": "Inspección física en sitio: estado real de fotos y servicios de agua, energía, wifi y aire.",
@@ -1019,6 +1102,30 @@
         "p0-cta": "Launch Live Simulator",
         "p0-status": "Live",
         "footer-simulator": "FX Simulator",
+        "footer-cargo": "ISO 668 Stowage",
+        "p4-badge": "International Logistics · Foreign Trade · Finance",
+        "p4-title": "ISO 668 Container Stowage and Working Capital Optimizer",
+        "p4-desc": "Logistics and financial planner for Colombian exports and imports. Models ISO 668 containers (20GP, 40GP and 40HC) with Invías road weight control (24.5 t per unit), an interactive 3D/2D technical viewer in HTML5 Canvas, working capital tied up in transit, and the LCL vs. FCL break-even point.",
+        "p4-m1-label": "ISO 668 Containers",
+        "p4-m2-label": "Invías Road Limit",
+        "p4-m2-val": "24.5 t per unit",
+        "p4-m3-label": "Shipping Decision",
+        "p4-m3-val": "LCL vs. FCL Break-even",
+        "p4-cta": "Launch Live Optimizer",
+        "p4-code": "Source Code",
+        "p4-scope": "Exports and Imports, Colombia",
+        "p4-head": "Stowage and Capital in Transit",
+        "p4-chart-title": "40HC container, interior dimensions",
+        "p4-chart-desc": "Isometric diagram of a 40HC container with its interior dimensions.",
+        "p4-dim-l": "L 12.03 m",
+        "p4-dim-w": "W 2.35 m",
+        "p4-dim-h": "H 2.69 m",
+        "p4-r1": "Technical Viewer",
+        "p4-v1": "Isometric, Plan and Elevation",
+        "p4-r2": "Gross Weight Checked",
+        "p4-v2": "Cargo + Tare",
+        "p4-r3": "Tied-up Capital",
+        "p4-v3": "By Days in Transit",
         "p1-badge": "Student Housing Marketplace",
         "p1-desc": "Dedicated student housing marketplace for the Universidad del Magdalena community in Santa Marta. Eliminates predatory brokers and rental scams through on-site physical auditing with the 'Verified by Nido ✓' seal, distance-to-campus and budget filtering ($400k-$1.4M COP), and assisted WhatsApp booking with transparent cost breakdown.",
         "p1-feat1": "On-site physical inspection: verifying real photo accuracy and essential water, power, wifi, and AC services.",
