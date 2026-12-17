@@ -430,8 +430,8 @@
         </figure>
 
         <div class="cell tint c2 metric-title"><h2 data-i18n="metrics-badge">Impacto Operativo Comprobado</h2></div>
-        <dl class="cell c3 metric"><dt data-i18n="metric-orders">Pedidos Automatizados (OCR)</dt><dd>8,836+</dd></dl>
-        <dl class="cell c3 metric lead"><dt data-i18n="metric-revenue">COP Facturación Gestionada</dt><dd>$140.4M</dd></dl>
+        <dl class="cell c3 metric"><dt data-i18n="metric-orders">Comprobantes / Pedidos (OCR)</dt><dd data-i18n="metric-orders-v">8.836+</dd></dl>
+        <dl class="cell c3 metric lead"><dt data-i18n="metric-revenue">COP Facturación Gestionada</dt><dd data-i18n="metric-revenue-v">$140,4M</dd></dl>
         <dl class="cell c2 metric share"><dt data-i18n="metric-digital">Adopción de Pagos Digitales</dt><dd>84%</dd></dl>
         <dl class="cell c2 metric"><dt data-i18n="metric-certs">Cursos y Certificaciones</dt><dd>+100</dd></dl>
 
@@ -491,7 +491,10 @@
             <ul class="tools-used">
               <li>Next.js / TypeScript</li><li>Monte Carlo (GBM)</li><li data-i18n="t-dian">Liquidación Aduanera DIAN</li><li>Forward NDF</li><li>CFaR 95%</li>
             </ul>
-            <a href="https://fx-import-simulator.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-main"><span data-i18n="p0-cta">Abrir Simulador en Vivo</span><svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></a>
+            <div class="actions">
+              <a href="https://fx-import-simulator.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-main"><span data-i18n="p0-cta">Abrir Simulador en Vivo</span><svg class="ico" aria-hidden="true"><use href="#i-out"/></svg></a>
+              <a href="https://github.com/IIJuanMakiaII/fx-import-simulator" target="_blank" rel="noopener noreferrer" class="btn btn-quiet"><svg class="ico ico-fill" aria-hidden="true"><use href="#i-github"/></svg><span data-i18n="p4-code">Código Fuente</span></a>
+            </div>
           </div>
 
           <div class="cell tint c5 col engine">
@@ -586,7 +589,7 @@
                 <span class="live"><svg class="ico ico-fill" aria-hidden="true"><use href="#i-dot"/></svg><span data-i18n="p0-status">En Producción</span></span>
               </div>
               <h3 class="name">Nido <small data-i18n="p1-title">Plataforma de Alojamiento Estudiantil en Santa Marta</small></h3>
-              <p class="desc" data-i18n="p1-desc">Marketplace especializado en alojamiento universitario para la comunidad de la Universidad del Magdalena en Santa Marta. Elimina intermediarios informales y fraudes mediante un protocolo presencial con sello «Verificado por Nido ✓», catálogo filtrable por distancia a pie al campus y presupuesto ($400k-$1.4M COP), y reserva asistida vía WhatsApp con desglose transparente de costos.</p>
+              <p class="desc" data-i18n="p1-desc">Marketplace especializado en alojamiento universitario para la comunidad de la Universidad del Magdalena en Santa Marta. Elimina intermediarios informales y fraudes mediante un protocolo presencial con sello «Verificado por Nido ✓», catálogo filtrable por distancia a pie al campus y presupuesto ($400k-$1,4M COP), y reserva asistida vía WhatsApp con desglose transparente de costos.</p>
             </div>
             <ul class="feat feat-2">
               <li><svg class="ico" aria-hidden="true"><use href="#i-seal"/></svg><b data-i18n="p1-feat1-t">Sello de Confianza</b><span data-i18n="p1-feat1">Inspección física en sitio: estado real de fotos y servicios de agua, energía, wifi y aire.</span></li>
@@ -630,8 +633,8 @@
             </div>
             <dl class="trio">
               <div><dt data-i18n="p2-m1-label">Días Operativos</dt><dd data-i18n="p2-m1-val">301 días</dd></div>
-              <div><dt data-i18n="p2-m2-label">Almuerzos Servidos</dt><dd>10,805</dd></div>
-              <div><dt data-i18n="p2-m3-label">Margen Operativo</dt><dd>30% ($42.1M)</dd></div>
+              <div><dt data-i18n="p2-m2-label">Almuerzos Servidos en 301 Días</dt><dd data-i18n="p2-m2-val">10.805</dd></div>
+              <div><dt data-i18n="p2-m3-label">Margen Operativo</dt><dd data-i18n="p2-m3-val">30% ($42,1M)</dd></div>
             </dl>
             <ul class="tools-used">
               <li>Python (Pandas / NumPy)</li><li>Google Cloud Vision OCR</li><li>Excel / Dashboards</li><li data-i18n="t-cash">Conciliación de Caja</li>
@@ -886,7 +889,9 @@
         "pillar2-p3": "Dashboards de conciliación financiera y analítica de ventas en tiempo real.",
         "cta-projects": "Explorar Casos de Estudio",
         "metrics-badge": "Impacto Operativo Comprobado",
-        "metric-orders": "Pedidos Automatizados (OCR)",
+        "metric-orders": "Comprobantes / Pedidos (OCR)",
+        "metric-orders-v": "8.836+",
+        "metric-revenue-v": "$140,4M",
         "metric-revenue": "COP Facturación Gestionada",
         "metric-digital": "Adopción de Pagos Digitales",
         "metric-certs": "Cursos y Certificaciones",
@@ -930,15 +935,17 @@
         "p4-r3": "Capital Inmovilizado",
         "p4-v3": "Según Días en Tránsito",
         "p1-badge": "Marketplace Estudiantil",
-        "p1-desc": "Marketplace especializado en alojamiento universitario para la comunidad de la Universidad del Magdalena en Santa Marta. Elimina intermediarios informales y fraudes mediante un protocolo presencial con sello «Verificado por Nido ✓», catálogo filtrable por distancia a pie al campus y presupuesto ($400k-$1.4M COP), y reserva asistida vía WhatsApp con desglose transparente de costos.",
+        "p1-desc": "Marketplace especializado en alojamiento universitario para la comunidad de la Universidad del Magdalena en Santa Marta. Elimina intermediarios informales y fraudes mediante un protocolo presencial con sello «Verificado por Nido ✓», catálogo filtrable por distancia a pie al campus y presupuesto ($400k-$1,4M COP), y reserva asistida vía WhatsApp con desglose transparente de costos.",
         "p1-feat1": "Inspección física en sitio: estado real de fotos y servicios de agua, energía, wifi y aire.",
         "p1-feat2": "Filtro por distancia al campus, contacto directo sin intermediarios y reserva protegida del primer mes.",
         "p1-cta": "Visitar Sitio en Vivo",
         "p2-badge": "Operaciones Reales",
         "p2-desc": "Automatiza pagos y pedidos con OCR, convirtiendo comprobantes en reportes financieros auditables.",
         "p2-m1-label": "Días Operativos",
-        "p2-m2-label": "Almuerzos Servidos",
+        "p2-m2-label": "Almuerzos Servidos en 301 Días",
+        "p2-m2-val": "10.805",
         "p2-m3-label": "Margen Operativo",
+        "p2-m3-val": "30% ($42,1M)",
         "p2-flow-title": "Pipeline de Datos",
         "p3-badge": "Diseño Circular",
         "p3-desc": "Reemplaza botellas plásticas con jabón biodegradable y reduce en 85% el volumen de envío.",
@@ -1083,7 +1090,9 @@
         "pillar2-p3": "Real-time sales analytics and financial reconciliation dashboards.",
         "cta-projects": "Explore Case Studies",
         "metrics-badge": "Proven Operational Impact",
-        "metric-orders": "Automated Orders (OCR)",
+        "metric-orders": "Receipts / Orders (OCR)",
+        "metric-orders-v": "8,836+",
+        "metric-revenue-v": "$140.4M",
         "metric-revenue": "COP Managed Revenue",
         "metric-digital": "Digital Payment Adoption",
         "metric-certs": "Courses and Certifications",
@@ -1134,8 +1143,10 @@
         "p2-badge": "Real Operations",
         "p2-desc": "Automates payments and bulk orders with OCR, turning receipts into auditable financial reports.",
         "p2-m1-label": "Operational Days",
-        "p2-m2-label": "Lunches Served",
+        "p2-m2-label": "Lunches Served in 301 Days",
+        "p2-m2-val": "10,805",
         "p2-m3-label": "Operating Margin",
+        "p2-m3-val": "30% ($42.1M)",
         "p2-flow-title": "Data Pipeline",
         "p3-badge": "Circular Design",
         "p3-desc": "Replaces plastic bottles with biodegradable soap and cuts shipping volume by 85%.",
